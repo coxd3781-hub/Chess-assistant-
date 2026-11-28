@@ -1,0 +1,9 @@
+Package: com.diego.chessassistant
+Name: ChessAssistant
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Stockfish 18 Chess Assistant for iOS
+Maintainer: coxd3781
+Author: coxd3781
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
